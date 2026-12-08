@@ -1,0 +1,14 @@
+{
+  "version": "4.0.7",
+  "tag": "V4.0.7",
+  "pkg_url": "https://aka.doubaocdn.com/s/HJVCPBkAnz",
+  "asset_name": "owc-v4-4.0.7-arm64.tar.gz",
+  "sha256": "d0a614a8b8ca3803757ae826c23ce0fe6a495be9b7c5593b707571355b477b04",
+  "size": 1410751,
+  "signature": "W5ZQbFfQsigK2ci2DuutcXuS1lUAGtR9uhy1g9VaTyO1XPEczBq6vxEtofek6MI/m3MWm6c9CuWhU/q51Y2IBw==",
+  "notes": "OWC V4.0.7：策略清空、WireGuard peer 重命名、空配置备份恢复、DDNS 密码字段识别、领域事件 fsync；沿用 4.0.6 的持久化事件日志与 SSE 重放。",
+  "download_url": "https://aka.doubaocdn.com/s/HJVCPBkAnz",
+  "mirror_urls": [
+    "https://my.feishu.cn/file/UXNAbuwtnoiSaYxiEUDcYOeEnue"
+  ]
+}
