@@ -1,9 +1,9 @@
 {
-  "version": "4.0.0",
-  "url": "https://aka.doubaocdn.com/s/muDriDhf0M",
-  "sha256": "1795915bc7c7082fa9e3d8d6f3e4f6656e31d4261806085ccf4f2824ab380101",
-  "size": 1377395,
-  "signature": "j/4YQ1kBmZaf0LC1ZElMKJUwqpuXHaDw1BBOZOemf08MrWvYuSFHBKU/GfgPR61v6IMpdS59faD/xg80oBqGDA==",
-  "notes": "OWC V4.0.0 首个 Rust 独立后端：事件驱动、TLS/SSE、配置事务、WireGuard/DDNS/策略、诊断/备份/OTA。",
-  "published_at": "2026-12-08T15:04:59Z"
+  "version": "4.0.1",
+  "url": "https://aka.doubaocdn.com/s/qbFIYEv1E7",
+  "sha256": "f1865c8d7837934244f0743dd996a2e47a733d01b3898900d00c0600f9c9c41e",
+  "size": 1377588,
+  "signature": "UNAPnPmcMGMa3O0VNB2O58fmvzIUAvIWe9+wTSrPViTysUTpZ7cy75N2C4pQyU+HeQSZxqQkkehhmIaxUY8XBA==",
+  "notes": "OWC V4.0.1：分离式 OTA 安装、默认签名更新源、依赖体检/网络质量/加速状态/日志、WireGuard 自定义网段与防火墙区域。",
+  "published_at": "2026-12-08T15:10:00Z"
 }
