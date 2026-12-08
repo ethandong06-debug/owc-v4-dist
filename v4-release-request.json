@@ -1,0 +1,12 @@
+{
+  "version": "4.0.3",
+  "tag": "V4.0.3",
+  "pkg_url": "https://aka.doubaocdn.com/s/KCeOzJxTN9",
+  "asset_name": "owc-v4-4.0.3-arm64.tar.gz",
+  "sha256": "abd5193a1cbfa44cc4225fb8b483a38844f0e3690a97bb9e0405411e6103d503",
+  "size": 1377143,
+  "signature": "Z3Rxt2jqR0viv7Lv7hNJaIHG1cd/Y6e+oKNkQAhzsmzzIWHqSn5agoD413a6InFX8VNnaHrESr1yPpt5MZ70DQ==",
+  "notes": "OWC V4.0.3：安装包文档与目录名修正；默认 HTTPS 9443 / 本地 HTTP 8089；WireGuard endpoint 校验；备份文件 600；版本由 Cargo 编译期注入。",
+  "download_url": "https://aka.doubaocdn.com/s/KCeOzJxTN9",
+  "mirror_urls": []
+}
