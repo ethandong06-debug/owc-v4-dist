@@ -4,23 +4,23 @@ OWC V4 是独立的 Rust 路由器后端，服务名 `owcd-v4`，API 前缀 `/ap
 
 ## 最新版本
 
-- 版本：4.0.1
-- 发布页：https://github.com/ethandong06-debug/owc-v4-dist/releases/tag/V4.0.1
+- 版本：4.0.3
+- 发布页：https://github.com/ethandong06-debug/owc-v4-dist/releases/tag/V4.0.3
 - 签名清单：https://github.com/ethandong06-debug/owc-v4-dist/releases/latest/download/v4-manifest.json
-- CDN 包：https://aka.doubaocdn.com/s/qbFIYEv1E7
-- 飞书包：https://my.feishu.cn/file/KSHsbvLNhoUsy7xI607cT8Mxnzg
-- 飞书清单：https://my.feishu.cn/file/ZvcKbMuiMoCMY0xtGI8cNulKnUe
+- CDN 包：https://aka.doubaocdn.com/s/KCeOzJxTN9
+- 飞书包：https://my.feishu.cn/file/Euz8bKNtSo33ahxuPUGcP45Lnye
+- 飞书清单：https://my.feishu.cn/file/XpfpbNv8moVOZvxYGHncIcqqnRc
 
 ## 安装
 
 ```sh
-curl -fL https://aka.doubaocdn.com/s/qbFIYEv1E7 -o owc-v4-4.0.1-arm64.tar.gz
-tar -xzf owc-v4-4.0.1-arm64.tar.gz
-cd owc-v4-4.0.1-arm64
+curl -fL https://aka.doubaocdn.com/s/KCeOzJxTN9 -o owc-v4-4.0.3-arm64.tar.gz
+tar -xzf owc-v4-4.0.3-arm64.tar.gz
+cd owc-v4-4.0.3-arm64
 ./install.sh
 ```
 
-安装后访问 `https://<路由器IP>:8443/health`，首次启动自动生成 TLS 自签证书。
+安装后访问 `https://<路由器IP>:9443/health`，首次启动自动生成 TLS 自签证书。
 
 ## 发布
 
