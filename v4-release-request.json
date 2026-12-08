@@ -1,0 +1,13 @@
+{
+  "version": "4.0.1",
+  "tag": "V4.0.1",
+  "pkg_url": "https://aka.doubaocdn.com/s/qbFIYEv1E7",
+  "asset_name": "owc-v4-4.0.1-arm64.tar.gz",
+  "sha256": "f1865c8d7837934244f0743dd996a2e47a733d01b3898900d00c0600f9c9c41e",
+  "size": 1377588,
+  "signature": "UNAPnPmcMGMa3O0VNB2O58fmvzIUAvIWe9+wTSrPViTysUTpZ7cy75N2C4pQyU+HeQSZxqQkkehhmIaxUY8XBA==",
+  "notes": "OWC V4.0.1：分离式 OTA 安装、默认签名更新源、依赖体检/网络质量/加速状态/日志、WireGuard 自定义网段与防火墙区域。",
+  "download_url": "https://aka.doubaocdn.com/s/qbFIYEv1E7",
+  "mirror_urls": [],
+  "published_at": "2026-12-08T15:10:00Z"
+}
