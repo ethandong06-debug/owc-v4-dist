@@ -1,9 +1,11 @@
 {
-  "version": "4.0.6",
-  "url": "https://aka.doubaocdn.com/s/HUQXmXRMQt",
-  "sha256": "48d19f76317d8c8c2137d102c030f4fc6c63eafd56241472663e5f787a52ba59",
-  "size": 1407416,
-  "signature": "jVTYoBeACA84oa3dBsLfDF69M8c0oV5vSTZz822wdj/uDoXfEV+pvpwfaJcRXmtxZ8mOvGGXh8vSmM5ONUj5DQ==",
-  "notes": "OWC V4.0.6：持久化事件日志与 SSE Last-Event-ID 重放、inotify 文件监听、领域事件补全、网络配置敏感字段脱敏；保留 4.0.5 事务快照权限收紧及 4.0.4 的请求体限长、OTA 防降级、WireGuard 恢复等修复。",
-  "published_at": "2026-12-08T23:27:04Z"
+  "version": "4.0.7",
+  "url": "https://aka.doubaocdn.com/s/HJVCPBkAnz",
+  "sha256": "d0a614a8b8ca3803757ae826c23ce0fe6a495be9b7c5593b707571355b477b04",
+  "size": 1410751,
+  "signature": "W5ZQbFfQsigK2ci2DuutcXuS1lUAGtR9uhy1g9VaTyO1XPEczBq6vxEtofek6MI/m3MWm6c9CuWhU/q51Y2IBw==",
+  "notes": "OWC V4.0.7：策略清空、WireGuard peer 重命名、空配置备份恢复、DDNS 密码字段识别、领域事件 fsync；沿用 4.0.6 的持久化事件日志与 SSE 重放。",
+  "mirror_urls": [
+    "https://my.feishu.cn/file/UXNAbuwtnoiSaYxiEUDcYOeEnue"
+  ]
 }
