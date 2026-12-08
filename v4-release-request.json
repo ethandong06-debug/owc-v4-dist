@@ -1,0 +1,13 @@
+{
+  "version": "4.0.0",
+  "tag": "V4.0.0",
+  "pkg_url": "https://aka.doubaocdn.com/s/muDriDhf0M",
+  "asset_name": "owc-v4-4.0.0-arm64.tar.gz",
+  "sha256": "1795915bc7c7082fa9e3d8d6f3e4f6656e31d4261806085ccf4f2824ab380101",
+  "size": 1377395,
+  "signature": "j/4YQ1kBmZaf0LC1ZElMKJUwqpuXHaDw1BBOZOemf08MrWvYuSFHBKU/GfgPR61v6IMpdS59faD/xg80oBqGDA==",
+  "notes": "OWC V4.0.0 首个 Rust 独立后端：事件驱动、TLS/SSE、配置事务、WireGuard/DDNS/策略、诊断/备份/OTA。",
+  "download_url": "https://aka.doubaocdn.com/s/muDriDhf0M",
+  "mirror_urls": [],
+  "published_at": "2026-12-08T15:04:59Z"
+}
