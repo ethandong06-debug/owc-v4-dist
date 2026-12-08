@@ -1,9 +1,9 @@
 {
-  "version": "4.0.4",
-  "url": "https://aka.doubaocdn.com/s/2k7HT1Jy9r",
-  "sha256": "5f508ac3da4d3002755bc7765decd7ee476c5104125ac0b11d2b47426635b694",
-  "size": 1391656,
-  "signature": "g7gOQ31l+XoTzqg2KwGfrCKQHc4Bn0lOtHEi1d7NOAwgVcUfjfy114iTLsJ9oPWWb030fjxrGvbkOQk4F4FMAw==",
-  "notes": "OWC V4.0.4：请求体限长、URL token 收紧、配置事务持久化与启动恢复、OTA 禁止降级重定向、WireGuard 关闭清理与启动恢复、策略 ID 稳定化、备份恢复前安全快照。",
-  "published_at": "2026-12-08T20:15:14Z"
+  "version": "4.0.5",
+  "url": "https://aka.doubaocdn.com/s/hxAIrUOzz0",
+  "sha256": "c6b92109afe589a9e97e59b6115521e56a2b116124aeda220456a18b75f93b96",
+  "size": 1391422,
+  "signature": "AZWslmIpR1sKHdIcFIKAKLA/5I8hYkWKsx/Sy0Y/kGeAlg4jHKOJ2SYNWaxVmYKYQIppfnnPPdLAAu5JdIMVDQ==",
+  "notes": "OWC V4.0.5：配置事务快照权限收紧为 0600，避免 PPPoE / 无线凭据以默认权限落盘；保留 4.0.4 的请求体限长、事务持久化、OTA 防降级、WireGuard 恢复等修复。",
+  "published_at": "2026-12-08T20:20:08Z"
 }
