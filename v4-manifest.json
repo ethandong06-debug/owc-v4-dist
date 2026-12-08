@@ -1,9 +1,8 @@
 {
-  "version": "4.0.1",
-  "url": "https://aka.doubaocdn.com/s/qbFIYEv1E7",
-  "sha256": "f1865c8d7837934244f0743dd996a2e47a733d01b3898900d00c0600f9c9c41e",
-  "size": 1377588,
-  "signature": "UNAPnPmcMGMa3O0VNB2O58fmvzIUAvIWe9+wTSrPViTysUTpZ7cy75N2C4pQyU+HeQSZxqQkkehhmIaxUY8XBA==",
-  "notes": "OWC V4.0.1：分离式 OTA 安装、默认签名更新源、依赖体检/网络质量/加速状态/日志、WireGuard 自定义网段与防火墙区域。",
-  "published_at": "2026-12-08T15:10:00Z"
+  "version": "4.0.2",
+  "url": "https://aka.doubaocdn.com/s/PRxFRqvYlB",
+  "sha256": "852ed3f456f2f9fc19e05d7f320fdb9f95d8bfb0d71f65c523259b512be32cf9",
+  "size": 1378596,
+  "signature": "oQzIBn56Ro/MLdbY1Z2QkPzrA2w4XaTATq1DKAzCZ33rP3liAaeHbZ3RPFSkbxKEUJBjmOkgyTng55NtboQsBQ==",
+  "notes": "OWC V4.0.2：默认 HTTPS 9443 / 本地 HTTP 8089，避免与 8443/8088 上的服务冲突；WireGuard endpoint 校验；备份文件 600；版本号改为编译期注入。"
 }
