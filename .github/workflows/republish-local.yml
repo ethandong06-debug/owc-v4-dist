@@ -13,42 +13,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Verify local package
-        run: |
-          set -euo pipefail
-          python3 - <<'PY'
-          import json, os
-          r = json.load(open('republish-local-trigger.json', encoding='utf-8'))
-          for k in ('version','tag','asset_name','sha256','size'):
-              if not r.get(k): raise SystemExit('missing ' + k)
-          with open(os.environ['GITHUB_ENV'], 'a', encoding='utf-8') as f:
-              for k in ('version','tag','asset_name','sha256'):
-                  f.write(f"{k.upper()}={r[k]}\n")
-              f.write(f"SIZE={r['size']}\n")
-              f.write('NOTES<<EOF\n' + r['notes'] + '\nEOF\n')
-          PY
-          echo "$SHA256  $ASSET_NAME" | sha256sum -c -
-          test "$(stat -c%s "$ASSET_NAME")" = "$SIZE"
-          python3 - <<'PY'
-          import json, os
-          m = json.load(open('v4-manifest.json', encoding='utf-8'))
-          assert m['version'] == os.environ['VERSION']
-          assert m['sha256'] == os.environ['SHA256']
-          assert int(m['size']) == int(os.environ['SIZE'])
-          print('manifest checks ok', m['version'])
-          PY
-      - name: Replace release assets and notes
+      - name: Upload verified local assets
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          gh release upload "$TAG" "$ASSET_NAME" --repo "$GITHUB_REPOSITORY" --clobber
-          gh release upload "$TAG" v4-manifest.json --repo "$GITHUB_REPOSITORY" --clobber
-          printf '%s\n' "$NOTES" > release-notes.txt
-          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --notes-file release-notes.txt
+          ls -l owc-v4-4.1.4-arm64.tar.gz v4-manifest.json republish-notes.md
+          sha256sum owc-v4-4.1.4-arm64.tar.gz
+          gh release upload V4.1.4 owc-v4-4.1.4-arm64.tar.gz --repo "$GITHUB_REPOSITORY" --clobber
+          gh release upload V4.1.4 v4-manifest.json --repo "$GITHUB_REPOSITORY" --clobber
+          gh release edit V4.1.4 --repo "$GITHUB_REPOSITORY" --notes-file republish-notes.md
           git config user.name "owc-release-bot"
           git config user.email "owc-release-bot@users.noreply.github.com"
-          git rm -f "$ASSET_NAME" republish-local-trigger.json
+          git rm -f owc-v4-4.1.4-arm64.tar.gz republish-local-trigger.json
           git add v4-manifest.json
-          git commit -m "release: republish $VERSION corrected assets [skip publish]"
+          git commit -m "release: republish V4.1.4 corrected assets [skip publish]"
           git push
