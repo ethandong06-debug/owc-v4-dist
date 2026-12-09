@@ -1,0 +1,9 @@
+{
+  "releases": [
+    {
+      "tag": "V4.1.2",
+      "latest": "V4.1.4",
+      "latest_url": "https://github.com/ethandong06-debug/owc-v4-dist/releases/tag/V4.1.4"
+    }
+  ]
+}
