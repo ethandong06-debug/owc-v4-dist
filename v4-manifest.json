@@ -1,12 +1,14 @@
 {
+  "product": "OWC V4",
   "version": "4.1.4",
-  "url": "https://aka.doubaocdn.com/s/4FoC6q9uiZ",
-  "sha256": "280b4385b43816d24c7aecd5d771a96e559513eed446d38cc34e94b245847a6e",
-  "size": 1516149,
-  "signature": "qxVrA2WNI8F4bWyewdzpnckd73rlhIEy9ph4hBzZ31oqPQsk7hKFz4cW29sbzS41NgdqDTL96qZfJ+vdi+CTAw==",
-  "notes": "# OWC V4.1.4\n\n- 版本：`4.1.4`\n- 日期：2026-12-09\n- 架构：arm64 静态二进制\n- 包：`owc-v4-4.1.4-arm64.tar.gz`\n- 大小：1,516,149 B\n- SHA-256：`280b4385b43816d24c7aecd5d771a96e559513eed446d38cc34e94b245847a6e`\n- 二进制 SHA-256：`435c4a035a92d78ced2875bc29206e1531d8e55c10b5e0b775998e535cd29380`\n- 清单签名：`qxVrA2WNI8F4bWyewdzpnckd73rlhIEy9ph4hBzZ31oqPQsk7hKFz4cW29sbzS41NgdqDTL96qZfJ+vdi+CTAw==`\n\n## 主要变化\n\n- 自愈配置备份保留最近 5 份；新增备份列表与单份恢复。恢复前自动创建安全备份，只允许恢复 `dropbear`、`firewall`、`network`。\n- dropbear 修复/恢复后延迟 2 秒后台重启，HTTP 响应不再等待；`network` 恢复返回 `reboot_required=true`，不现场切断远程通道。\n- 策略白名单覆盖 `/etc/config/firewall` 的内部 zone：`lan`、`guest`、`owc_guest` 以及 network 含 `lan/guest` 的 zone；没有可用 zone 时回退 `lan`。\n- 规则数在保存前预检 64 条上限，超限不写入 `policy.json`；`GET /api/v4/policy` 返回 `runtime.zones` 与 `runtime.rule_limit`。\n- 审计同时读取 `events.jsonl` 与 4 MB 归档 `events.jsonl.1`，返回轮转元数据。\n- 新增 `GET /api/v4/selfheal/backups`、`POST /api/v4/selfheal/restore`。\n\n## 验证\n\n- `cargo test --quiet`：49 passed / 0 failed。\n- arm64 musl release 构建通过，无编译警告。\n- VM 无 `/etc/config`、`wg`、ubus，真实路由器现场验收未做；访客 zone 依赖设备上已存在对应 firewall zone。\n\n## 下载\n\n- CDN：https://aka.doubaocdn.com/s/4FoC6q9uiZ\n- 清单：https://aka.doubaocdn.com/s/PiOgN7489w\n- 飞书：https://my.feishu.cn/file/V1ArbHhgDozSKBx6To6clesinPh\n- 清单飞书：https://my.feishu.cn/file/F0KJbvF2uoqQCyxcHCgcGfsonIf\n- GitHub Release：https://github.com/ethandong06-debug/owc-v4-dist/releases/tag/V4.1.4\n",
-  "mirror_urls": [
-    "https://my.feishu.cn/file/V1ArbHhgDozSKBx6To6clesinPh"
-  ],
-  "published_at": "2026-12-09T12:40:00+08:00"
+  "build": "4.1.4",
+  "api": "v4",
+  "service": "owcd-v4",
+  "arch": "arm64",
+  "sha256": "19e670ce6e4836261e66462f7decbfc48d1c950fb10e355a8e25aa8fd18e4095",
+  "size": 1516148,
+  "url": "",
+  "signature": "ghVAaIMCQEUcfMY3juNz7ODxSbpUdiohUgbwC7EP6wyUr3l29Jf9Pj4c+8Tis78qPx2I+xd2eRW2Xkh3D5W4DA==",
+  "public_key": "ffef8dfc9e818fe2a0b70c18c2f3b03608707e3d50464f40a355096f142881d5",
+  "canonical": "4.1.4\n19e670ce6e4836261e66462f7decbfc48d1c950fb10e355a8e25aa8fd18e4095\n1516148"
 }
