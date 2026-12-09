@@ -1,11 +1,11 @@
 {
-  "version": "4.1.0",
-  "url": "https://aka.doubaocdn.com/s/aeeOm7t8de",
-  "sha256": "91e0b414f1f7bce88aa47d58519bd7ce20c21f9766b938f67d84f5877848d59f",
-  "size": 1486794,
-  "signature": "3l2Na8movOgQNUAQSKvlzNxdE9HVQmHZV2tPIQ7u0SA8f+i9BpouOKvqEMR8gUfT2cSVDE0a2poMjOdb0crcBQ==",
-  "notes": "OWC V4.1.0：App V4 全量接入；策略持久化/别名/封禁/日程；访客网络；安全审计与自愈；固定命令预设；分钟级历史；WireGuard 访客分享 TTL/撤销/reconcile；WiFi radios 与设备类型/封禁合并。",
+  "version": "4.1.1",
+  "url": "https://aka.doubaocdn.com/s/gBWg4W76GE",
+  "sha256": "f5c7cc91ee505e50ceec27ad6685c724a109a73bebbfcc0badd406e948fc8dd2",
+  "size": 1485623,
+  "signature": "3zmiSnfwaObnhDW72NOSS4CL6nElVJ4Ln+xU4QYgUjUWjV4ey77CLGGu2qBWWmNuhJ3FiqupE7Hl4HymnATgCA==",
+  "notes": "OWC V4.1.1：补 GET/POST 更新源连通性测试接口 /api/v4/system/update/source/test，App 设置页测试主源/兜底源不再 404；逐源返回版本、延迟与错误。功能与安全范围同 4.1.0。",
   "mirror_urls": [
-    "https://my.feishu.cn/file/MFI7bNhZHoYdtBxpGQSc27vMnIg"
+    "https://my.feishu.cn/file/UxAubykd6o2u3Ox6OWVciC7cngf"
   ]
 }
