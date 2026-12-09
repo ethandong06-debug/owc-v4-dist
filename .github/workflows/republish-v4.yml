@@ -1,0 +1,67 @@
+name: republish-v4-assets
+
+on:
+  push:
+    paths:
+      - republish-v4-trigger.json
+
+permissions:
+  contents: write
+
+jobs:
+  republish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify package and manifest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os
+          r = json.load(open('republish-v4-trigger.json', encoding='utf-8'))
+          for k in ('version','tag','pkg_url','manifest_url','asset_name','sha256','size'):
+              if not r.get(k): raise SystemExit('missing ' + k)
+          with open(os.environ['GITHUB_ENV'], 'a', encoding='utf-8') as f:
+              for k in ('version','tag','pkg_url','manifest_url','asset_name','sha256'):
+                  f.write(f"{k.upper()}={r[k]}\n")
+              f.write(f"SIZE={r['size']}\n")
+              f.write('NOTES<<EOF\n' + r['notes'] + '\nEOF\n')
+          PY
+          curl -fL -4 --http1.1 --retry 5 --retry-all-errors --connect-timeout 30 --max-time 300 "$PKG_URL" -o "$ASSET_NAME"
+          echo "$SHA256  $ASSET_NAME" | sha256sum -c -
+          test "$(stat -c%s "$ASSET_NAME")" = "$SIZE"
+          curl -fL -4 --http1.1 --retry 5 --retry-all-errors --connect-timeout 30 --max-time 120 "$MANIFEST_URL" -o v4-manifest.json
+          python3 - <<'PY'
+          import json, os
+          m = json.load(open('v4-manifest.json', encoding='utf-8'))
+          assert m['version'] == os.environ['VERSION']
+          assert m['sha256'] == os.environ['SHA256']
+          assert int(m['size']) == int(os.environ['SIZE'])
+          m['url'] = os.environ['PKG_URL']
+          if os.environ.get('MIRROR_URL'):
+              m['mirror_urls'] = [os.environ['MIRROR_URL']]
+          if os.environ.get('PUBLISHED_AT'):
+              m['published_at'] = os.environ['PUBLISHED_AT']
+          m['notes'] = os.environ['NOTES']
+          with open('v4-manifest.json', 'w', encoding='utf-8') as f:
+              json.dump(m, f, ensure_ascii=False, indent=2)
+              f.write('\n')
+          print('manifest checks ok', m['version'], m['sha256'])
+          PY
+      - name: Replace release assets and notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release upload "$TAG" "$ASSET_NAME" --repo "$GITHUB_REPOSITORY" --clobber
+          gh release upload "$TAG" v4-manifest.json --repo "$GITHUB_REPOSITORY" --clobber
+          printf '%s\n' "$NOTES" > release-notes.txt
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --notes-file release-notes.txt
+          git config user.name "owc-release-bot"
+          git config user.email "owc-release-bot@users.noreply.github.com"
+          git add v4-manifest.json
+          git rm -f republish-v4-trigger.json
+          git commit -m "release: republish $VERSION manifest [skip publish]"
+          git push
