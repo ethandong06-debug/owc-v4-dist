@@ -1,11 +1,11 @@
 {
-  "version": "4.0.7",
-  "url": "https://aka.doubaocdn.com/s/HJVCPBkAnz",
-  "sha256": "d0a614a8b8ca3803757ae826c23ce0fe6a495be9b7c5593b707571355b477b04",
-  "size": 1410751,
-  "signature": "W5ZQbFfQsigK2ci2DuutcXuS1lUAGtR9uhy1g9VaTyO1XPEczBq6vxEtofek6MI/m3MWm6c9CuWhU/q51Y2IBw==",
-  "notes": "OWC V4.0.7：策略清空、WireGuard peer 重命名、空配置备份恢复、DDNS 密码字段识别、领域事件 fsync；沿用 4.0.6 的持久化事件日志与 SSE 重放。",
+  "version": "4.1.0",
+  "url": "https://aka.doubaocdn.com/s/aeeOm7t8de",
+  "sha256": "91e0b414f1f7bce88aa47d58519bd7ce20c21f9766b938f67d84f5877848d59f",
+  "size": 1486794,
+  "signature": "3l2Na8movOgQNUAQSKvlzNxdE9HVQmHZV2tPIQ7u0SA8f+i9BpouOKvqEMR8gUfT2cSVDE0a2poMjOdb0crcBQ==",
+  "notes": "OWC V4.1.0：App V4 全量接入；策略持久化/别名/封禁/日程；访客网络；安全审计与自愈；固定命令预设；分钟级历史；WireGuard 访客分享 TTL/撤销/reconcile；WiFi radios 与设备类型/封禁合并。",
   "mirror_urls": [
-    "https://my.feishu.cn/file/UXNAbuwtnoiSaYxiEUDcYOeEnue"
+    "https://my.feishu.cn/file/MFI7bNhZHoYdtBxpGQSc27vMnIg"
   ]
 }
