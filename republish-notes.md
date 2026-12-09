@@ -4,10 +4,10 @@
 - 日期：2026-12-09
 - 架构：arm64 静态二进制
 - 包：`owc-v4-4.1.4-arm64.tar.gz`
-- 大小：1,516,148 B
-- SHA-256：`19e670ce6e4836261e66462f7decbfc48d1c950fb10e355a8e25aa8fd18e4095`
+- 大小：1,516,158 B
+- SHA-256：`22ff612b07f3d919e4e372938928a9638774cc0eb748fbd8e96f2272cf89efad`
 - 二进制 SHA-256：`435c4a035a92d78ced2875bc29206e1531d8e55c10b5e0b775998e535cd29380`
-- 清单签名：`ghVAaIMCQEUcfMY3juNz7ODxSbpUdiohUgbwC7EP6wyUr3l29Jf9Pj4c+8Tis78qPx2I+xd2eRW2Xkh3D5W4DA==`
+- 清单签名：`d3QlT7hs0UE93XPYgsYprwdfYFbBDYD63oWsaR5vztJwY4Eqo9zWgH5DmlxalLycliWPDA/L0kSIUHRj7+yXBA==`
 
 ## 主要变化
 
@@ -17,6 +17,7 @@
 - 规则数在保存前预检 64 条上限，超限不写入 `policy.json`；`GET /api/v4/policy` 返回 `runtime.zones` 与 `runtime.rule_limit`。
 - 审计同时读取 `events.jsonl` 与 4 MB 归档 `events.jsonl.1`，返回轮转元数据。
 - 新增 `GET /api/v4/selfheal/backups`、`POST /api/v4/selfheal/restore`。
+- 修正包内 `README.md` 与 `VERSION` 的版本一致性。
 
 ## 验证
 
@@ -26,9 +27,8 @@
 
 ## 下载
 
-- CDN：https://aka.doubaocdn.com/s/KPAbZnjwH3
-- 清单：https://aka.doubaocdn.com/s/OJLWKFRJdJ
-- 飞书：https://my.feishu.cn/file/Owmeb3MxOoMIYrxOreJcb8G6nHf
-- 清单飞书：https://my.feishu.cn/file/UHHAbFvLHo95iYxfnOMcW4jhnqc
+- CDN：https://aka.doubaocdn.com/s/nnd2b8HfvP
+- 清单：https://aka.doubaocdn.com/s/J9cFJB9hW2
+- 飞书：https://my.feishu.cn/file/PsyDbhbhaoTDCuxA6cLcq4i0nnd
+- 清单飞书：https://my.feishu.cn/file/VVESbWWAEohtHmxdUqOcNsMknC1
 - GitHub Release：https://github.com/ethandong06-debug/owc-v4-dist/releases/tag/V4.1.4
-
