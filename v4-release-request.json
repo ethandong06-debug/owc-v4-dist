@@ -1,0 +1,15 @@
+{
+  "version": "4.1.6",
+  "tag": "V4.1.6",
+  "pkg_url": "https://aka.doubaocdn.com/s/DWMHn6ANSA",
+  "asset_name": "owc-v4-4.1.6-arm64.tar.gz",
+  "sha256": "757fd096ca1b431807406107f7f9952ad0b3d6292ca73b6df46c1a679cf9bf93",
+  "size": 1538973,
+  "signature": "bH8XKLaTvnLDaieBbox6RCeNmTtgH2XwK5w1Er+Bc6ZVB0+Fol5LriAWEH0xDqHSoQqLu86IfO3ejk5XHtkxDw==",
+  "notes": "# OWC V4.1.6\n\n停止/卸载修复：事件监听可取消，SIGTERM 不再卡住；退出时删除 owcwg4 与 network.owcwg4；卸载脚本确认进程死亡后才删文件，失败以 3 退出并保留数据；安装前保存基线。\n\n- CDN：https://aka.doubaocdn.com/s/DWMHn6ANSA\n- 飞书：https://my.feishu.cn/file/SAXEbjXIuoCO2Cx6Ae2cnBBZngb\n",
+  "download_url": "https://aka.doubaocdn.com/s/DWMHn6ANSA",
+  "mirror_urls": [
+    "https://my.feishu.cn/file/SAXEbjXIuoCO2Cx6Ae2cnBBZngb"
+  ],
+  "published_at": "2026-12-10T21:50:00+08:00"
+}
