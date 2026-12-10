@@ -1,19 +1,12 @@
 {
-  "product": "OWC V4",
-  "version": "4.1.4",
-  "build": "4.1.4",
-  "api": "v4",
-  "service": "owcd-v4",
-  "arch": "arm64",
-  "sha256": "22ff612b07f3d919e4e372938928a9638774cc0eb748fbd8e96f2272cf89efad",
-  "size": 1516158,
-  "url": "https://aka.doubaocdn.com/s/nnd2b8HfvP",
-  "signature": "d3QlT7hs0UE93XPYgsYprwdfYFbBDYD63oWsaR5vztJwY4Eqo9zWgH5DmlxalLycliWPDA/L0kSIUHRj7+yXBA==",
-  "public_key": "ffef8dfc9e818fe2a0b70c18c2f3b03608707e3d50464f40a355096f142881d5",
-  "canonical": "4.1.4\n22ff612b07f3d919e4e372938928a9638774cc0eb748fbd8e96f2272cf89efad\n1516158",
+  "version": "4.1.5",
+  "url": "https://aka.doubaocdn.com/s/OIbNyGlEIV",
+  "sha256": "264634a03b8e2e0ecb5452d86efd6e3ff1ce652b96c6fc2180f84a505409b36c",
+  "size": 1532672,
+  "signature": "IqMT2sRH5sSDXRMNrzrmsHF49UUd1eOtiZicuPNJVpEmN2oykvIUPyD8wtP3MtQOTu8FiK0OXJT21TYBrevgAw==",
+  "notes": "# OWC V4.1.5\n\nWiFi 数据补齐：按 radio 聚合、能力/客户端/频宽/国家完整返回，修复多 SSID 重复与编辑只读。\n\n- CDN：https://aka.doubaocdn.com/s/OIbNyGlEIV\n- 飞书：https://my.feishu.cn/file/PRKAbqCHioIWh3xmp46csaHjnMc\n",
   "mirror_urls": [
-    "https://my.feishu.cn/file/PsyDbhbhaoTDCuxA6cLcq4i0nnd"
+    "https://my.feishu.cn/file/PRKAbqCHioIWh3xmp46csaHjnMc"
   ],
-  "notes": "# OWC V4.1.4\n\n- 版本：`4.1.4`\n- 日期：2026-12-09\n- 架构：arm64 静态二进制\n- 包：`owc-v4-4.1.4-arm64.tar.gz`\n- 大小：1,516,158 B\n- SHA-256：`22ff612b07f3d919e4e372938928a9638774cc0eb748fbd8e96f2272cf89efad`\n- 二进制 SHA-256：`435c4a035a92d78ced2875bc29206e1531d8e55c10b5e0b775998e535cd29380`\n- 清单签名：`d3QlT7hs0UE93XPYgsYprwdfYFbBDYD63oWsaR5vztJwY4Eqo9zWgH5DmlxalLycliWPDA/L0kSIUHRj7+yXBA==`\n\n## 主要变化\n\n- 自愈配置备份保留最近 5 份；新增备份列表与单份恢复。恢复前自动创建安全备份，只允许恢复 `dropbear`、`firewall`、`network`。\n- dropbear 修复/恢复后延迟 2 秒后台重启，HTTP 响应不再等待；`network` 恢复返回 `reboot_required=true`，不现场切断远程通道。\n- 策略白名单覆盖 `/etc/config/firewall` 的内部 zone：`lan`、`guest`、`owc_guest` 以及 network 含 `lan/guest` 的 zone；没有可用 zone 时回退 `lan`。\n- 规则数在保存前预检 64 条上限，超限不写入 `policy.json`；`GET /api/v4/policy` 返回 `runtime.zones` 与 `runtime.rule_limit`。\n- 审计同时读取 `events.jsonl` 与 4 MB 归档 `events.jsonl.1`，返回轮转元数据。\n- 新增 `GET /api/v4/selfheal/backups`、`POST /api/v4/selfheal/restore`。\n- 修正包内 `README.md` 与 `VERSION` 的版本一致性。\n\n## 验证\n\n- `cargo test --quiet`：49 passed / 0 failed。\n- arm64 musl release 构建通过，无编译警告。\n- VM 无 `/etc/config`、`wg`、ubus，真实路由器现场验收未做；访客 zone 依赖设备上已存在对应 firewall zone。\n\n## 下载\n\n- CDN：https://aka.doubaocdn.com/s/nnd2b8HfvP\n- 清单：https://aka.doubaocdn.com/s/J9cFJB9hW2\n- 飞书：https://my.feishu.cn/file/PsyDbhbhaoTDCuxA6cLcq4i0nnd\n- 清单飞书：https://my.feishu.cn/file/VVESbWWAEohtHmxdUqOcNsMknC1\n- GitHub Release：https://github.com/ethandong06-debug/owc-v4-dist/releases/tag/V4.1.4\n",
-  "published_at": "2026-12-09T13:15:00+08:00"
+  "published_at": "2026-12-10T17:10:00+08:00"
 }
