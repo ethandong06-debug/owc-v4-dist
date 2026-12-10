@@ -1,12 +1,12 @@
 {
-  "version": "4.1.5",
-  "url": "https://aka.doubaocdn.com/s/OIbNyGlEIV",
-  "sha256": "264634a03b8e2e0ecb5452d86efd6e3ff1ce652b96c6fc2180f84a505409b36c",
-  "size": 1532672,
-  "signature": "IqMT2sRH5sSDXRMNrzrmsHF49UUd1eOtiZicuPNJVpEmN2oykvIUPyD8wtP3MtQOTu8FiK0OXJT21TYBrevgAw==",
-  "notes": "# OWC V4.1.5\n\nWiFi 数据补齐：按 radio 聚合、能力/客户端/频宽/国家完整返回，修复多 SSID 重复与编辑只读。\n\n- CDN：https://aka.doubaocdn.com/s/OIbNyGlEIV\n- 飞书：https://my.feishu.cn/file/PRKAbqCHioIWh3xmp46csaHjnMc\n",
+  "version": "4.1.6",
+  "url": "https://aka.doubaocdn.com/s/DWMHn6ANSA",
+  "sha256": "757fd096ca1b431807406107f7f9952ad0b3d6292ca73b6df46c1a679cf9bf93",
+  "size": 1538973,
+  "signature": "bH8XKLaTvnLDaieBbox6RCeNmTtgH2XwK5w1Er+Bc6ZVB0+Fol5LriAWEH0xDqHSoQqLu86IfO3ejk5XHtkxDw==",
+  "notes": "# OWC V4.1.6\n\n停止/卸载修复：事件监听可取消，SIGTERM 不再卡住；退出时删除 owcwg4 与 network.owcwg4；卸载脚本确认进程死亡后才删文件，失败以 3 退出并保留数据；安装前保存基线。\n\n- CDN：https://aka.doubaocdn.com/s/DWMHn6ANSA\n- 飞书：https://my.feishu.cn/file/SAXEbjXIuoCO2Cx6Ae2cnBBZngb\n",
   "mirror_urls": [
-    "https://my.feishu.cn/file/PRKAbqCHioIWh3xmp46csaHjnMc"
+    "https://my.feishu.cn/file/SAXEbjXIuoCO2Cx6Ae2cnBBZngb"
   ],
-  "published_at": "2026-12-10T17:10:00+08:00"
+  "published_at": "2026-12-10T21:50:00+08:00"
 }
