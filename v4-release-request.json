@@ -1,0 +1,15 @@
+{
+  "version": "4.1.7",
+  "tag": "V4.1.7",
+  "pkg_url": "https://aka.doubaocdn.com/s/PyD6Ce7CnW",
+  "asset_name": "owc-v4-4.1.7-arm64.tar.gz",
+  "sha256": "f7ac78511353ac441647f9ab15c5a8195ba92a232cbcae9eba27bc21b187cab3",
+  "size": 1554269,
+  "signature": "ceNCrA7PbSOOljguFFw9DT2AhfO7DNcPe1W7IvHTv5p8307YnGcSJJ7j3U5dlh45zoG7DevJQMrT5wF+exvYAg==",
+  "notes": "# OWC V4.1.7\n\n设备流量补齐：`/devices` 新增 conntrack 聚合的 `rx_bytes/tx_bytes/rx_rate/tx_rate`，并新增 `/api/v4/devices/traffic`；超过 20,000 条 conntrack 或不可读时明确标记不可用。\n\n新增 `GET /api/v4/network/inventory`，补齐能力清单中已声明但缺失的 `network.inventory` 路由。任务取消现在会 abort 运行中的任务，完成路径不再覆盖取消状态。\n\n安全：`GET /wireguard` 与 peer 写入响应不再返回私钥/预共享密钥；`GET /wifi` 的 `config` 对 PSK/密码字段脱敏。设备发现增加 `/proc/net/arp` 兜底。\n\n- CDN：https://aka.doubaocdn.com/s/PyD6Ce7CnW\n- 清单：https://aka.doubaocdn.com/s/qM0qgxdoFs\n- 飞书：https://my.feishu.cn/file/KxrDbgua1oALKPxpJrAcoTFEnlg\n- 飞书清单：https://my.feishu.cn/file/VgfpbOwIQowju0x0Z3bcoPUpnWd\n",
+  "download_url": "https://aka.doubaocdn.com/s/PyD6Ce7CnW",
+  "mirror_urls": [
+    "https://my.feishu.cn/file/KxrDbgua1oALKPxpJrAcoTFEnlg"
+  ],
+  "published_at": "2026-12-11T15:05:00+08:00"
+}
