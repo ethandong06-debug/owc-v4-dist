@@ -4,22 +4,22 @@ OWC V4 是独立的 Rust 路由器后端，服务名 `owcd-v4`，API 前缀 `/ap
 
 ## 最新版本
 
-- 版本：`4.1.6`
-- 发布页：https://github.com/ethandong06-debug/owc-v4-dist/releases/tag/V4.1.6
-- 源码快照：https://github.com/ethandong06-debug/owc-v4/tree/V4.1.6
+- 版本：`4.1.7`
+- 发布页：https://github.com/ethandong06-debug/owc-v4-dist/releases/tag/V4.1.7
+- 源码快照：https://github.com/ethandong06-debug/owc-v4/tree/V4.1.7
 - 签名清单：https://github.com/ethandong06-debug/owc-v4-dist/releases/latest/download/v4-manifest.json
-- CDN 包：https://aka.doubaocdn.com/s/DWMHn6ANSA
-- CDN 清单：https://aka.doubaocdn.com/s/CxdW39uU1q
-- 飞书包：https://my.feishu.cn/file/SAXEbjXIuoCO2Cx6Ae2cnBBZngb
-- SHA-256：`757fd096ca1b431807406107f7f9952ad0b3d6292ca73b6df46c1a679cf9bf93`
-- 大小：1,538,973 B
+- CDN 包：https://aka.doubaocdn.com/s/PyD6Ce7CnW
+- CDN 清单：https://aka.doubaocdn.com/s/qM0qgxdoFs
+- 飞书包：https://my.feishu.cn/file/KxrDbgua1oALKPxpJrAcoTFEnlg
+- SHA-256：`f7ac78511353ac441647f9ab15c5a8195ba92a232cbcae9eba27bc21b187cab3`
+- 大小：1,554,269 B
 
 ## 安装
 
 ```sh
-curl -fL https://aka.doubaocdn.com/s/DWMHn6ANSA -o owc-v4-4.1.6-arm64.tar.gz
-tar -xzf owc-v4-4.1.6-arm64.tar.gz
-cd owc-v4-4.1.6-arm64
+curl -fL https://aka.doubaocdn.com/s/PyD6Ce7CnW -o owc-v4-4.1.7-arm64.tar.gz
+tar -xzf owc-v4-4.1.7-arm64.tar.gz
+cd owc-v4-4.1.7-arm64
 ./install.sh
 ```
 
@@ -29,6 +29,7 @@ cd owc-v4-4.1.6-arm64
 
 | 版本 | 日期 | 摘要 | 发布页 |
 |---|---|---|---|
+| `4.1.7` | 2026-12-11 | 设备 conntrack 流量与 `/devices/traffic`、`network/inventory`、任务取消 abort、WireGuard/WiFi 密钥脱敏、ARP 设备兜底 | [V4.1.7](https://github.com/ethandong06-debug/owc-v4-dist/releases/tag/V4.1.7) |
 | `4.1.6` | 2026-12-10 | 停止/卸载修复：事件监听可取消、WireGuard 对称拆除、卸载确认进程死亡、安装前基线 | [V4.1.6](https://github.com/ethandong06-debug/owc-v4-dist/releases/tag/V4.1.6) |
 | `4.1.4` | 2026-12-09 | 自愈备份保留 5 份并支持恢复、白名单覆盖访客 zone、64 条规则预检、审计归档 | [V4.1.4](https://github.com/ethandong06-debug/owc-v4-dist/releases/tag/V4.1.4) |
 | `4.1.3` | 2026-12-09 | 白名单真正下发：允许设备 ACCEPT + 默认 REJECT，空名单拒绝开启 | [V4.1.3](https://github.com/ethandong06-debug/owc-v4-dist/releases/tag/V4.1.3) |
