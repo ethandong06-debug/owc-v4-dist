@@ -4,22 +4,23 @@ OWC V4 是独立的 Rust 路由器后端，服务名 `owcd-v4`，API 前缀 `/ap
 
 ## 最新版本
 
-- 版本：`4.1.7`
-- 发布页：https://github.com/ethandong06-debug/owc-v4-dist/releases/tag/V4.1.7
-- 源码快照：https://github.com/ethandong06-debug/owc-v4/tree/V4.1.7
+- 版本：`4.1.8`
+- 发布页：https://github.com/ethandong06-debug/owc-v4-dist/releases/tag/V4.1.8
+- 源码快照：https://github.com/ethandong06-debug/owc-v4/tree/V4.1.8
 - 签名清单：https://github.com/ethandong06-debug/owc-v4-dist/releases/latest/download/v4-manifest.json
-- CDN 包：https://aka.doubaocdn.com/s/PyD6Ce7CnW
-- CDN 清单：https://aka.doubaocdn.com/s/qM0qgxdoFs
-- 飞书包：https://my.feishu.cn/file/KxrDbgua1oALKPxpJrAcoTFEnlg
-- SHA-256：`f7ac78511353ac441647f9ab15c5a8195ba92a232cbcae9eba27bc21b187cab3`
-- 大小：1,554,269 B
+- CDN 包：https://aka.doubaocdn.com/s/uVVOQJQMxI
+- CDN 清单：https://aka.doubaocdn.com/s/RQEhNN1r7D
+- 飞书包：https://my.feishu.cn/file/VTnkblpyaoV7iMxPjT5c1tWNnDb
+- 飞书清单：https://my.feishu.cn/file/P0zLbX1cRocET8xk7Tcchwqzn4d
+- SHA-256：`b7675f1e4cf2ab6fbdf746eb321874387e8fe67f7755efa2747be8ec4d30b96f`
+- 大小：1,555,773 B
 
 ## 安装
 
 ```sh
-curl -fL https://aka.doubaocdn.com/s/PyD6Ce7CnW -o owc-v4-4.1.7-arm64.tar.gz
-tar -xzf owc-v4-4.1.7-arm64.tar.gz
-cd owc-v4-4.1.7-arm64
+curl -fL https://aka.doubaocdn.com/s/uVVOQJQMxI -o owc-v4-4.1.8-arm64.tar.gz
+tar -xzf owc-v4-4.1.8-arm64.tar.gz
+cd owc-v4-4.1.8-arm64
 ./install.sh
 ```
 
@@ -29,6 +30,7 @@ cd owc-v4-4.1.7-arm64
 
 | 版本 | 日期 | 摘要 | 发布页 |
 |---|---|---|---|
+| `4.1.8` | 2026-12-11 | 修复 inventory 匿名段/VLAN 识别、任务取消注册窗口、STALE 邻居覆盖在线状态 | [V4.1.8](https://github.com/ethandong06-debug/owc-v4-dist/releases/tag/V4.1.8) |
 | `4.1.7` | 2026-12-11 | 设备 conntrack 流量与 `/devices/traffic`、`network/inventory`、任务取消 abort、WireGuard/WiFi 密钥脱敏、ARP 设备兜底 | [V4.1.7](https://github.com/ethandong06-debug/owc-v4-dist/releases/tag/V4.1.7) |
 | `4.1.6` | 2026-12-10 | 停止/卸载修复：事件监听可取消、WireGuard 对称拆除、卸载确认进程死亡、安装前基线 | [V4.1.6](https://github.com/ethandong06-debug/owc-v4-dist/releases/tag/V4.1.6) |
 | `4.1.4` | 2026-12-09 | 自愈备份保留 5 份并支持恢复、白名单覆盖访客 zone、64 条规则预检、审计归档 | [V4.1.4](https://github.com/ethandong06-debug/owc-v4-dist/releases/tag/V4.1.4) |

@@ -1,0 +1,15 @@
+{
+  "version": "4.1.8",
+  "tag": "V4.1.8",
+  "pkg_url": "https://aka.doubaocdn.com/s/uVVOQJQMxI",
+  "asset_name": "owc-v4-4.1.8-arm64.tar.gz",
+  "sha256": "b7675f1e4cf2ab6fbdf746eb321874387e8fe67f7755efa2747be8ec4d30b96f",
+  "size": 1555773,
+  "signature": "maRC4D7THA6e4lKwMekl6xuZfJbc88g117b2R8MkiihwJOP/tz0NJv1FpWRedJ+hNencYROHEmJ3VYTtNJLSBQ==",
+  "notes": "# OWC V4.1.8\n\n修复 4.1.7 `network/inventory` 的 UCI 识别：改用 `__type` 判断段类型，保留 `@device[n]` / `@switch_vlan[n]` 匿名段；`config device` + `type=8021q`、`switch_vlan`、`bridge-vlan` 正确归入 VLAN。VLAN 配置补齐 `type/id_key/mtu` 等字段。\n\n任务取消的 `AbortHandle` 改为在 map 锁内注册，消除取消窗口；`ip neigh` 的 STALE 不再覆盖 ARP 已确认的在线状态。\n\n- CDN：https://aka.doubaocdn.com/s/uVVOQJQMxI\n- 清单：https://aka.doubaocdn.com/s/RQEhNN1r7D\n- 飞书：https://my.feishu.cn/file/VTnkblpyaoV7iMxPjT5c1tWNnDb\n- 飞书清单：https://my.feishu.cn/file/P0zLbX1cRocET8xk7Tcchwqzn4d\n",
+  "download_url": "https://aka.doubaocdn.com/s/uVVOQJQMxI",
+  "mirror_urls": [
+    "https://my.feishu.cn/file/VTnkblpyaoV7iMxPjT5c1tWNnDb"
+  ],
+  "published_at": "2026-12-11T15:20:00+08:00"
+}
